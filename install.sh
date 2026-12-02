@@ -19,3 +19,20 @@ mkdir -p "$AURORAE_DIR"
 cp -a aurorae/themes/Void-Reaper "$AURORAE_DIR/"
 
 echo "Installed Void Reaper window decorations"
+
+# Install Fastfetch Configuration
+
+FASTFETCH_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/fastfetch"
+
+mkdir -p "$FASTFETCH_DIR"
+
+# Back up existing configuration
+if [[ -f "$FASTFETCH_DIR/config.jsonc" ]]; then
+    cp -a "$FASTFETCH_DIR/config.jsonc" \
+        "$FASTFETCH_DIR/config.jsonc.backup"
+fi
+
+cp -a fastfetch/config.jsonc "$FASTFETCH_DIR/"
+cp -a fastfetch/reaper.txt "$FASTFETCH_DIR/"
+
+echo "Installed Void Reaper Fastfetch configuration"
