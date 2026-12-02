@@ -10,7 +10,7 @@ run the command bellow to install the theme
 
 # TO DO
 
-Konsole, fastfetch rice \
+Konsole fastfetch rice \
 btop rice \
 conky style widget \
 Other widgets \
