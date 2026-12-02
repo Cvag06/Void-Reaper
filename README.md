@@ -7,3 +7,11 @@ run the command bellow to install the theme
 ```sh
 ./install.sh
 ```
+
+# TO DO
+
+Konsole, fastfetch rice
+btop rice
+conky style widget
+Other widgets
+cava rice
