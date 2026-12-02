@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" width="330" height="100" viewBox="0 0 330 100" id="svg2" version="1.1" inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)" sodipodi:docname="panel-background.svg">
+  <defs id="defs4">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#F4F0FF;
+        stop-color:#F4F0FF;
+      }
+      .ColorScheme-Background {
+        color:#0B0918;
+        stop-color:#0B0918;
+      }
+      .ColorScheme-Highlight {
+        color:#8424F5;
+        stop-color:#8424F5;
+      }
+      .ColorScheme-ViewText {
+        color:#F4F0FF;
+        stop-color:#F4F0FF;
+      }
+      .ColorScheme-ViewBackground {
+        color:#06060D;
+        stop-color:#06060D;
+      }
+      .ColorScheme-ViewHover {
+        color:#8424F5;
+        stop-color:#8424F5;
+      }
+      .ColorScheme-ViewFocus{
+        color:#A855FF;
+        stop-color:#A855FF;
+      }
+      .ColorScheme-ButtonText {
+        color:#CFC0F5;
+        stop-color:#CFC0F5;
+      }
+      .ColorScheme-ButtonBackground {
+        color:#17102B;
+        stop-color:#17102B;
+      }
+      .ColorScheme-ButtonHover {
+        color:#8424F5;
+        stop-color:#8424F5;
+      }
+      .ColorScheme-ButtonFocus{
+        color:#A855FF;
+        stop-color:#A855FF;
+      }
+      </style>
+  </defs>
+  <sodipodi:namedview id="base" pagecolor="#b0dba0" bordercolor="#cc0000" borderopacity="1" inkscape:pageopacity="0" inkscape:pageshadow="2" inkscape:zoom="16.545481" inkscape:cx="41.159274" inkscape:cy="22.997216" inkscape:document-units="px" inkscape:current-layer="layer1" showgrid="true" inkscape:showpageshadow="false" borderlayer="true" units="px" inkscape:window-width="3440" inkscape:window-height="1373" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1" showguides="true" fit-margin-top="0" fit-margin-left="0" fit-margin-right="0" fit-margin-bottom="0" inkscape:document-rotation="0" inkscape:pagecheckerboard="1" inkscape:blackoutopacity="0.0" inkscape:deskcolor="#d1d1d1">
+    <inkscape:grid type="xygrid" id="grid3336" empspacing="2" originx="0" originy="-91.999976" spacingy="1" spacingx="1" units="px"/>
+  </sodipodi:namedview>
+  <metadata id="metadata7">
+    <rdf:RDF>
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g inkscape:label="Layer 1" inkscape:groupmode="layer" id="layer1" transform="translate(0,-904.36218)">
+    <rect style="opacity:1;fill:#ff6600;fill-opacity:1;stroke:none" id="hint-tile-center" width="5" height="5" x="0" y="904.36218"/>
+    <rect style="fill:#ff00ff" id="thick-hint-top-margin" x="35" y="910.36218" width="4.0000019" height="8.0000048"/>
+    <rect style="fill:#ff00ff" id="thick-hint-bottom-margin" x="31" y="946.36218" width="4" height="8.0001907"/>
+    <rect style="fill:#ff00ff" id="thick-hint-right-margin" transform="rotate(90)" x="932.36218" y="-56.999985" width="3.9999771" height="7.9999847"/>
+    <rect style="fill:#ff00ff" id="thick-hint-left-margin" transform="rotate(90)" x="928.36218" y="-21" width="4.0000229" height="8.0000076"/>
+    <rect style="fill:#800080" id="hint-bottom-margin" x="35" y="950.36218" width="4" height="4.0002136"/>
+    <rect style="fill:#800080" id="hint-right-margin" transform="rotate(90)" x="928.36218" y="-56.999985" width="3.9999771" height="3.9999847"/>
+    <rect style="fill:#800080" id="hint-left-margin" transform="rotate(90)" x="932.36218" y="-17" width="4.0000229" height="4.0000076"/>
+    <rect style="fill:#800080" id="hint-top-margin" x="31" y="910.36218" width="4.0000019" height="3.9999795"/>
+    <rect x="1" id="thick-center" y="960.36218" width="2" height="2"/>
+  </g>
+<g id="center"><rect x="204" y="24" width="32" height="32" fill="#06060D" opacity="1"/></g><g id="top"><rect x="204" y="10" width="32" height="14" fill="#06060D" opacity="1"/><rect x="204" y="10" width="32" height="1" fill="#59308F"/></g><g id="bottom"><rect x="204" y="56" width="32" height="14" fill="#06060D" opacity="1"/><rect x="204" y="69" width="32" height="1" fill="#59308F"/></g><g id="left"><rect x="190" y="24" width="14" height="32" fill="#06060D" opacity="1"/><rect x="190" y="24" width="1" height="32" fill="#59308F"/></g><g id="right"><rect x="236" y="24" width="14" height="32" fill="#06060D" opacity="1"/><rect x="249" y="24" width="1" height="32" fill="#59308F"/></g><g id="topleft" transform="translate(190 10) scale(1 1)"><path d="M 14 0 L 14 14 L 0 14 A 14 14 0 0 1 14 0 Z" fill="#06060D" opacity="1"/><path d="M 0 14 A 14 14 0 0 1 14 0 L 14 1 A 13 13 0 0 0 1 14 Z" fill="#59308F"/></g><g id="topright" transform="translate(250 10) scale(-1 1)"><path d="M 14 0 L 14 14 L 0 14 A 14 14 0 0 1 14 0 Z" fill="#06060D" opacity="1"/><path d="M 0 14 A 14 14 0 0 1 14 0 L 14 1 A 13 13 0 0 0 1 14 Z" fill="#59308F"/></g><g id="bottomleft" transform="translate(190 70) scale(1 -1)"><path d="M 14 0 L 14 14 L 0 14 A 14 14 0 0 1 14 0 Z" fill="#06060D" opacity="1"/><path d="M 0 14 A 14 14 0 0 1 14 0 L 14 1 A 13 13 0 0 0 1 14 Z" fill="#59308F"/></g><g id="bottomright" transform="translate(250 70) scale(-1 -1)"><path d="M 14 0 L 14 14 L 0 14 A 14 14 0 0 1 14 0 Z" fill="#06060D" opacity="1"/><path d="M 0 14 A 14 14 0 0 1 14 0 L 14 1 A 13 13 0 0 0 1 14 Z" fill="#59308F"/></g><g id="mask-center"><rect x="274" y="24" width="32" height="32" fill="#000000" opacity="1"/></g><g id="mask-top"><rect x="274" y="10" width="32" height="14" fill="#000000" opacity="1"/></g><g id="mask-bottom"><rect x="274" y="56" width="32" height="14" fill="#000000" opacity="1"/></g><g id="mask-left"><rect x="260" y="24" width="14" height="32" fill="#000000" opacity="1"/></g><g id="mask-right"><rect x="306" y="24" width="14" height="32" fill="#000000" opacity="1"/></g><g id="mask-topleft" transform="translate(260 10) scale(1 1)"><path d="M 14 0 L 14 14 L 0 14 A 15 15 0 0 1 14 0 Z" fill="#000000"/></g><g id="mask-topright" transform="translate(320 10) scale(-1 1)"><path d="M 14 0 L 14 14 L 0 14 A 15 15 0 0 1 14 0 Z" fill="#000000"/></g><g id="mask-bottomleft" transform="translate(260 70) scale(1 -1)"><path d="M 14 0 L 14 14 L 0 14 A 15 15 0 0 1 14 0 Z" fill="#000000"/></g><g id="mask-bottomright" transform="translate(320 70) scale(-1 -1)"><path d="M 14 0 L 14 14 L 0 14 A 15 15 0 0 1 14 0 Z" fill="#000000"/></g></svg>

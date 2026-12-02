@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="70" viewBox="0 0 160 70">
+<g transform="translate(0 0)">
+<rect id="decoration-center" x="8" y="8" width="32" height="32" fill="#0B0918"/>
+<g id="decoration-top"><rect x="8" y="0" width="32" height="8" fill="#0B0918"/><rect x="8" y="0" width="32" height="1" fill="#39216B"/></g>
+<rect id="decoration-bottom" x="8" y="40" width="32" height="1" fill="#39216B"/>
+<rect id="decoration-left" x="0" y="8" width="1" height="32" fill="#39216B"/>
+<rect id="decoration-right" x="47" y="8" width="1" height="32" fill="#39216B"/>
+<g id="decoration-topleft" transform="translate(0 0)"><path d="M0 8 A8 8 0 0 1 8 0 H9 V8 Z" fill="#39216B"/><path d="M1 8 A7 7 0 0 1 8 1 H9 V8 Z" fill="#0B0918"/></g>
+<g id="decoration-topright" transform="translate(48 0) scale(-1 1)"><path d="M0 8 A8 8 0 0 1 8 0 H9 V8 Z" fill="#39216B"/><path d="M1 8 A7 7 0 0 1 8 1 H9 V8 Z" fill="#0B0918"/></g>
+<rect id="decoration-bottomleft" x="0" y="40" width="1" height="1" fill="#39216B"/>
+<rect id="decoration-bottomright" x="47" y="40" width="1" height="1" fill="#39216B"/>
+<rect id="decoration-hint-stretch-borders" x="55" y="0" width="1" height="1" fill="#000000"/>
+</g>
+<rect id="decoration-maximized-center" x="0" y="50" width="32" height="16" fill="#0B0918"/>
+<g transform="translate(80 0)">
+<rect id="decoration-inactive-center" x="8" y="8" width="32" height="32" fill="#0B0918"/>
+<g id="decoration-inactive-top"><rect x="8" y="0" width="32" height="8" fill="#0B0918"/><rect x="8" y="0" width="32" height="1" fill="#17102B"/></g>
+<rect id="decoration-inactive-bottom" x="8" y="40" width="32" height="1" fill="#17102B"/>
+<rect id="decoration-inactive-left" x="0" y="8" width="1" height="32" fill="#17102B"/>
+<rect id="decoration-inactive-right" x="47" y="8" width="1" height="32" fill="#17102B"/>
+<g id="decoration-inactive-topleft" transform="translate(0 0)"><path d="M0 8 A8 8 0 0 1 8 0 H9 V8 Z" fill="#17102B"/><path d="M1 8 A7 7 0 0 1 8 1 H9 V8 Z" fill="#0B0918"/></g>
+<g id="decoration-inactive-topright" transform="translate(48 0) scale(-1 1)"><path d="M0 8 A8 8 0 0 1 8 0 H9 V8 Z" fill="#17102B"/><path d="M1 8 A7 7 0 0 1 8 1 H9 V8 Z" fill="#0B0918"/></g>
+<rect id="decoration-inactive-bottomleft" x="0" y="40" width="1" height="1" fill="#17102B"/>
+<rect id="decoration-inactive-bottomright" x="47" y="40" width="1" height="1" fill="#17102B"/>
+<rect id="decoration-inactive-hint-stretch-borders" x="55" y="0" width="1" height="1" fill="#000000"/>
+</g>
+<rect id="decoration-maximized-inactive-center" x="80" y="50" width="32" height="16" fill="#0B0918"/>
+</svg>

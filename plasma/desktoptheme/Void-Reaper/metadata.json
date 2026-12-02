@@ -1,0 +1,9 @@
+{
+  "KPlugin": {
+    "Id": "Void-Reaper",
+    "Name": "Void Reaper",
+    "Version": "0.1.0",
+    "Description": "Dark violet Plasma style",
+    "License": "MIT"
+  }
+}
