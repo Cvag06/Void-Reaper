@@ -53,7 +53,6 @@ FallbackTheme=breeze-dark
 )
 
 def hex_to_rgb(color):
-    """Convert a HEX colour into KDE's RGB format."""
 
     color = color.lstrip("#")
 

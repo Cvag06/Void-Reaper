@@ -4,7 +4,7 @@ Name=Void Reaper
 [Colors:Window]
 BackgroundNormal=11,9,24
 BackgroundAlternate=23,16,43
-ForegroundNormal=244,240,255
+ForegroundNormal=181,128,255
 ForegroundInactive=207,192,245
 DecorationFocus=168,85,255
 DecorationHover=132,36,245
